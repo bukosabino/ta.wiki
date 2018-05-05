@@ -1,6 +1,8 @@
 ## Instructions to update doc to readthedocs.io
 
-1. make html
+1. cd docs
+2. make html
+
 
 #### Notes:
 
